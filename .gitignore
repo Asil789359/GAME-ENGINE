@@ -1,0 +1,25 @@
+# Build directories
+build/
+bin/
+lib/
+out/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+
+# IDEs
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.user
+*.suo
+.idea/
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
